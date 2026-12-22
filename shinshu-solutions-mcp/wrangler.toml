@@ -1,0 +1,18 @@
+name = "shinshu-solutions-mcp"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shinshu-solutions"
+database_id = "b3463aea-6a59-4794-9f9d-e9a56167fb46"
+
+[[routes]]
+pattern = "mcp.shinshusolutions.com/*"
+zone_name = "shinshusolutions.com"
+
+# After deploy, run:
+#   wrangler secret put MCP_SECRET
+# Then paste the shared secret when prompted.
+# Use the same secret in the dashboard's Agent Sam tool config.
